@@ -6,20 +6,20 @@ require_relative "lib/custom_download_strategy"
 class Accessboss < Formula
   desc "Ephemeral AWS access management from the command line"
   homepage "https://github.com/webbhalsa/accessboss-cli"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.2/accessboss-cli_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "2ffee06eae55000b978dbf689a757fd88ee839530aec072b90cf2dfda0062303"
+      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.3/accessboss-cli_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "a95e63b337a984f2277ca1003d6e2edcfba6dac623cda9a039563289f9b9ba7e"
 
       define_method(:install) do
         bin.install "accessboss"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.2/accessboss-cli_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "29146c2e974d13b90cb4eebd25051da678707af2997bdbd378ccee571fdff1eb"
+      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.3/accessboss-cli_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "76a981a057f1586deb2d8f0edcd8da6970fa533f83850dbbdf699120a93e53c4"
 
       define_method(:install) do
         bin.install "accessboss"
@@ -29,15 +29,15 @@ class Accessboss < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.2/accessboss-cli_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "0461cbcfcb02a250e92659ebe31f30ee7633f8feaf62471946314da074ddfc68"
+      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.3/accessboss-cli_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "bbbe631b9745b440ed36ee3b3b7203101b5b415f0d84393c3b6268a2c233c5b0"
       define_method(:install) do
         bin.install "accessboss"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.2/accessboss-cli_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "70e5b3cfda8a349e8cfdeed424ba106506819fb8186bdf227f3581dbae4a3b07"
+      url "https://github.com/webbhalsa/accessboss-cli/releases/download/v0.1.3/accessboss-cli_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f15b021821c0b5e54b59288d0b3aaa1fff6b1d24cd8509f1eaa5e13c539ede1d"
       define_method(:install) do
         bin.install "accessboss"
       end
